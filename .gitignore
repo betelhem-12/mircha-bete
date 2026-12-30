@@ -21,3 +21,8 @@ Thumbs.db
 
 # Build output
 **/dist/
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
