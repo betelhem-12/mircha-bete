@@ -1,0 +1,32 @@
+{
+  "bole": {
+    "latitude": 8.9822541,
+    "longitude": 38.8383871,
+    "label": "Bole, \u1266\u120c, \u12a0\u12f2\u1235 \u12a0\u1260\u1263, \u12a2\u1275\u12ee\u1335\u12eb"
+  },
+  "figa": {
+    "latitude": 9.0017358,
+    "longitude": 38.8305231,
+    "label": "CMC Figa to Goro, \u12e8\u12ab \u1266\u120c \u1266\u1273, Bole, \u12a0\u12f2\u1235 \u12a0\u1260\u1263, 5648, \u12a2\u1275\u12ee\u1335\u12eb"
+  },
+  "kirkos": {
+    "latitude": 9.0026308,
+    "longitude": 38.7579708,
+    "label": "Kirkos, \u1242\u122d\u1246\u1235 \u12ad\u134d\u1208 \u12a8\u1270\u121b Kirkos, \u12a0\u12f2\u1235 \u12a0\u1260\u1263, \u12a2\u1275\u12ee\u1335\u12eb"
+  },
+  "cmc": {
+    "latitude": 9.019766,
+    "longitude": 38.8475773,
+    "label": "CMC, Bole, \u12a0\u12f2\u1235 \u12a0\u1260\u1263, \u12a2\u1275\u12ee\u1335\u12eb"
+  },
+  "summit": {
+    "latitude": 9.0099552,
+    "longitude": 38.8515827,
+    "label": "Salitemihret - Summit Road, \u12e8\u12ab \u1266\u120c \u1266\u1273, Bole, \u12a0\u12f2\u1235 \u12a0\u1260\u1263, 7898, \u12a2\u1275\u12ee\u1335\u12eb"
+  },
+  "ayat": {
+    "latitude": 9.0345734,
+    "longitude": 38.8460555,
+    "label": "Ayat, Yeka, Addis Ababa, Ethiopia (OpenStreetMap node 627216291)"
+  }
+}
